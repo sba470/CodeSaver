@@ -1,0 +1,37 @@
+
+{
+  "name": "codesaver",
+  "displayName": "CodeSaver",
+  "description": "Save selected code snippets into separate files",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "codesaver.saveSnippet",
+        "title": "CodeSaver: Save Selected Code"
+      },
+      
+      {
+        "command": "codesaver.showSnippets",
+        "title": "CodeSaver: Show Saved Snippets"
+      },
+      
+      {
+        "command": "codesaver.deleteSnippet",
+        "title": "CodeSaver: Delete Snippet"
+      },
+
+      {
+        "command": "codesaver.searchSnippets",
+        "title": "CodeSaver: Search Snippets"
+      }
+
+    ]
+  }
+}
